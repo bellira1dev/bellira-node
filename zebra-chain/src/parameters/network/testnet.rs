@@ -621,7 +621,7 @@ impl Default for ParametersBuilder {
             should_lock_funding_stream_address_period: false,
             pre_blossom_halving_interval: PRE_BLOSSOM_HALVING_INTERVAL,
             post_blossom_halving_interval: POST_BLOSSOM_HALVING_INTERVAL,
-            should_allow_unshielded_coinbase_spends: false,
+            should_allow_unshielded_coinbase_spends: true,
             initial_nsm_value_balance: None,
             nsm_reissuance_height: None,
             lockbox_disbursements: testnet::NU6_1_LOCKBOX_DISBURSEMENTS
